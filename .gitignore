@@ -1,0 +1,15 @@
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.coverage
+htmlcov
+.env
+.idea
+*.egg-info
+dist
+build
+*.log
+test_tz_moon.db
